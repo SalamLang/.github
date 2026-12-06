@@ -25,7 +25,7 @@
 
 <br>
 
-[Get started](https://github.com/SalamLang/Salam#quick-installing) · [English docs](https://salamlang.github.io/Salam/) · [فارسی](https://www.salamlang.ir/) · [Try the playground](https://editor.salamlang.ir/) · [Source code](https://github.com/SalamLang/Salam)
+[Get started](https://github.com/SalamLang/Salam#quick-installing) · [English docs](https://en.salamlang.ir/learn/) · [مستندات فارسی](https://www.salamlang.ir/learn/) · [Try the playground](https://editor.salamlang.ir/) · [Source code](https://github.com/SalamLang/Salam)
 
 </div>
 
@@ -130,8 +130,10 @@ end
 
 | Resource | What it offers |
 | --- | --- |
-| [English documentation](https://salamlang.github.io/Salam/) | Language guides, tutorials, and project documentation |
-| [فارسی](https://www.salamlang.ir/) | Salam in Persian |
+| [English website](https://en.salamlang.ir/) | News, downloads, and the standard library reference |
+| [English documentation](https://en.salamlang.ir/learn/) | Language guides and tutorials |
+| [وب‌سایت فارسی](https://www.salamlang.ir/) | Salam in Persian |
+| [مستندات فارسی](https://www.salamlang.ir/learn/) | Language guides and tutorials in Persian |
 | [Online playground](https://editor.salamlang.ir/) | Experiment with Salam in your browser |
 | [VS Code extension](https://marketplace.visualstudio.com/items?itemName=salamlanguage.salam-programming-language) | Syntax highlighting and language tooling |
 | [Other editor integrations](https://github.com/SalamLang/Salam/tree/main/extensions) | Support for Vim, Emacs, JetBrains IDEs, and more |
